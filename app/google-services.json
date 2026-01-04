@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "880319870900",
+    "project_id": "healthapp-caf26",
+    "storage_bucket": "healthapp-caf26.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880319870900:android:d4cb26a477d39ed2cca4e1",
+        "android_client_info": {
+          "package_name": "com.example.healthapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQHFwrkLOxvT-Fe-azOeBT92GNLYeHhHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

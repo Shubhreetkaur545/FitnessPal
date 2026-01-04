@@ -1,0 +1,316 @@
+<resources>
+    <string name="app_name">HealthApp</string>
+    <string name="title_activity_second2">SecondActivity2</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string-array name="title_story">
+        <item>Healthy Drinks</item>
+        <item>Super Foods</item>
+        <item>Reduce Cravings</item>
+        <item>Go Greem</item>
+        <item>Avoid Sugar and Junk</item>
+        <item>Include More Protein</item>
+        <item>Include Salads </item>
+        <item>Stay Hydrated</item>
+        <item>Eat Seasonal Fruits</item>
+        <item>Go Active</item>
+
+    </string-array>
+    <string-array name="details_story">
+        <item><br> <b>Healthy Drinks \n </b> </br>
+            <br> \n </br>
+            <br>  water is the smartest drink out there,but if you are craving something \n </br>
+            <br>  more, these healthy drinks will give you boost of nutrition.\n</br>
+            <br> \n </br>
+            <br> \n </br>
+
+            <br> 1. Green Tea \n </br>
+            <br> \n </br>
+            <br> 2. Pomegranate Juice \n </br>
+            <br> \n </br>
+            <br> 3. Beetroot Juice \n </br>
+            <br> \n </br>
+            <br> 4. Coconut Water \n </br>
+            <br> \n </br>
+            <br> 5. Cranberry Juice \n </br>
+            <br> \n </br>
+            <br> 6. Mint Tea \n </br>
+            <br> \n </br>
+            <br> 7. Homemade Smoothies \n </br>
+            <br> \n </br>
+            <br> 8. Lemon Water \n </br>
+            <br> \n </br>
+            <br>  9. Almond Milk \n </br>
+            <br> \n </br>
+            <br> 10. Ginger Tea \n </br>
+        </item>
+        <item><br> <b>Super Foods \n </b> </br>
+            <br> \n </br>
+       <br> Super Foods are high in antioxidants and protect from free radicals and \n </br>
+       <br> germs. It flushes out toxins from body and keeps organs healthy. \n</br>
+            <br> \n </br>
+       <br> Here are some foods that are worthy of esteemed superfood title: \n</br>
+            <br> \n </br>
+
+            1. Dark Leafy Greens
+            <br> \n </br>
+            <br> \n </br>
+            2. Chia Seeds
+            <br> \n </br>
+            <br> \n </br>
+            3. Pumpkin Seeds
+            <br> \n </br>
+            <br> \n </br>
+            4. Eggs
+            <br> \n </br>
+            <br> \n </br>
+            5. Legumes
+            <br> \n </br>
+            <br> \n </br>
+            6. Nuts
+            <br> \n </br>
+            <br> \n </br>
+            7. Ginger
+            <br> \n </br>
+            <br> \n </br>
+            8. Avacado
+            <br> \n </br>
+            <br> \n </br>
+            9. Mushrooms
+            <br> \n </br>
+            <br> \n </br>
+            10. Olive Oil</item>
+        <item><br> <b> Reduce Cravings \n </b> </br>
+            <br> \n </br>
+        <br> Food Cravings are dieters  worst enemy.Cravings are one of the biggest reasons \n </br>
+        <br> why people have problems losing weight and keeping it off.\n </br>
+            <br> \n </br>
+            <br> Here are some tips to prevent unhealthy food cravings: \n </br>
+            <br> \n </br>
+            1. Drink Water
+            <br> \n </br>
+            <br> \n </br>
+            2. Eat More Protein
+            <br> \n </br>
+            <br> \n </br>
+            3. Plan Your Meals
+            <br> \n </br>
+            <br> \n </br>
+            4. Avoid Getting Extremely Hungry
+            <br> \n </br>
+            <br> \n </br>
+            5. Fight Stress
+            <br> \n </br>
+            <br> \n </br>
+            6. Get Enough Sleep
+            <br> \n </br>
+            <br> \n </br>
+            7. Practice Mindful eating
+            <br> \n </br>
+            <br> \n </br>
+            8. Increase Fiber Intake
+            <br> \n </br>
+            <br> \n </br>
+            9. Avoid Trigger Foods
+            <br> \n </br>
+            <br> \n </br>
+           10. Exercise Daily</item>
+        <item><br> <b> Go Green \n </b> </br>
+            <br> \n </br>
+       <br> Green Eating mrans a healthy and sustaniable diet that is good for you and planet. \n </br>
+            <br> Green Eating is a way of eating thats better for you and planet. \n </br>
+            <br> \n </br>
+            <br> Tips for Going Green: \n </br>
+            <br> \n </br>
+            1. Eat a varied balanced diet to maintain healthy body weight.
+            <br> \n </br>
+            <br> \n </br>
+            2. Eat more Plant- Based foods ,including at least five portions of fruit and
+            vegetables per day.
+            <br> \n </br>
+            <br> \n </br>
+            3. Moderate meat consumptions, and enjoy more peas,beans,nuts and other sources
+            of protein.
+            <br> \n </br>
+            <br> \n </br>
+            4. Include milk and dairy products in diet and seek out plant-based alternatives.
+            <br> \n </br>
+            <br> \n </br>
+            5. Eat fewer foods high in sugar and salt.
+        </item>
+        <item><br> <b> Avoid Junk and Sugar \n </b> </br>
+            <br> \n </br>
+            <br> Junk Food is food that contains high levels of fat,sugar and lacks nutrients such as fibre,
+                vitamins and minerals. \n </br>
+            <br> \n </br>
+            <br> There are few simple things yo can do to control junk and sugar intake: \n </br>
+            <br> \n </br>
+            1. Plan Ahead.
+            <br> \n </br>
+            <br> \n </br>
+            2. Eat Healthy Fats.
+            <br> \n </br>
+            <br> \n </br>
+            3. Eat Enough Protein.
+            <br> \n </br>
+            <br> \n </br>
+            4. Try Different Fruits.
+            <br> \n </br>
+            <br> \n </br>
+            5. Focus on adding healthy foods.
+            <br> \n </br>
+            <br> \n </br>
+            6. Get More Sleep.
+        </item>
+        <item><br> <b> Include More Protein \n </b></br>
+            <br> \n </br>
+            <br> A high Protein intake may hepl increase weight lose,enhance muscle growth and improve overall \n</br>
+            <br> health.Your body depends on protein for vital processes.\n</br>
+            <br> \n </br>
+            <br> Here are some tips to increase your protein intake: \n</br>
+            <br> \n </br>
+            1. Add Protein to every meal.
+            <br> \n </br>
+            <br> \n </br>
+            2. Eat More Legumes.
+            <br> \n </br>
+            <br> \n </br>
+            3. Swap Cereals for Higher Protein Options.
+            <br> \n </br>
+            <br> \n </br>
+            4. Add Collagen to Tea and Coffee.
+            <br> \n </br>
+            <br> \n </br>
+            5. Use Nuts and Seeds in Plant Based Recipes.
+            <br> \n </br>
+            <br> \n </br>
+            6. Eat High Protein Carbs.
+            <br> \n </br>
+            <br> \n </br>
+            7. Add Blended Lentils to Soups and Sauces.
+            <br> \n </br>
+            <br> \n </br>
+            8. Eat High Protein Salads.
+            <br> \n </br>
+            <br> \n </br>
+            9. Choose Greek Yogurt.
+            <br> \n </br>
+            <br> \n </br>
+           10. Indulge in Cottage Cheese.
+        <br> \n </br> </item>
+        <item><br> <b> Include Salads \n </b></br>
+            <br> \n </br>
+            <br>Salads are bounteous,fresh,colorful,crisp vegetables and friuts blended together that are \n</br>
+            <br> refreshing and unpretentious.Salads contains Vitamins ,Calcium,Fiber and Folates.They do not \n</br>
+            <br> contain cholesterol and are naturally low in calories.\n </br>
+            <br> \n </br>
+            <br> Here are some healthy salads you can try:\n </br>
+            <br> \n </br>
+            1. Taco Salad
+            <br> \n </br>
+            <br> \n </br>
+            2. Warm Cauliflower Salad
+            <br> \n </br>
+            <br> \n </br>
+            3. Tomato and Black Ben Salad
+            <br> \n </br>
+            <br> \n </br>
+            4. Peanut Lime Salad
+            <br> \n </br>
+            <br> \n </br>
+            5. Chicken Hummus Salad
+            <br> \n </br>
+            <br> \n </br>
+            6. Pesto Chicken Salad
+            <br> \n </br>
+            <br> \n </br>
+            7. Quinoa Salad with Greens and Raisins
+            <br> \n </br>
+            <br> \n </br>
+            8. Greek salad
+            <br> \n </br>
+            <br> \n </br>
+            9. Chicken and Spinach Salad
+            <br> \n </br>
+            <br> \n </br>
+            10.Roasted Cabbage Salad
+            <br> \n </br>
+
+        </item>
+        <item><br> <b> Stay Hydrated \n</b></br>
+            <br> \n </br>
+            <br> Staying Hydrated is one of the best things you can do for your overall health.It can support \n </br>
+            <br> physical performance and mental health.\n </br>
+            <br> \n </br>
+            <br> Tips to stay Hydrated: \n </br>
+            <br> \n </br>
+            1. Drink atleast 2 Litres of water daily.
+            <br> \n </br>
+            <br> \n </br>
+            2. Drink a glass of water as first thing in morning.
+            <br> \n </br>
+            <br> \n </br>
+            3. Use alarms or reminders to your advantage.
+            <br> \n </br>
+            <br> \n </br>
+            4. Drink water before each meal.
+            <br> \n </br>
+            <br> \n </br>
+            5. Add calorie free flavoring to water.
+            <br> \n </br>
+            <br> \n </br>
+            6. Swap high sugar drinks with water.
+            <br> \n </br>
+            <br> \n </br>
+            7. Set a daily goal.
+        </item>
+        <item><br><b> Include Seasonal Fruits \n </b></br>
+            <br> \n </br>
+            <br> Eating Seasonal Fruits means adding variety to your diet, which promote overall health. \n </br>
+            <br> Seasonal fruits contains high concentration of vitamins,minerals ,fibre and antioxidants. \n </br>
+            <br> \n </br>
+            <br>  Benefits of eating Seasonal Fruits: \n </br>
+            <br> \n </br>
+             1. Add Nutritional Variety to your diet.
+            <br> \n </br>
+            <br> \n </br>
+             2. It contributes to more sustainable diet.
+            <br> \n </br>
+            <br> \n </br>
+             3. It improves Nutrition, Taste and Quality of Fruits.
+            <br> \n </br>
+            <br> \n </br>
+             4. They provide a great variety of minerals and vitamins.
+            <br> \n </br>
+            <br> \n </br>
+             5. Seasonal Fruits contain high Nutritional Value than others.
+        </item>
+        <item><br> <b> Go Active \n </b></br>
+            <br> \n </br>
+            <br>Regular Physical Activity is one of the most important thing you can do for your health. \n </br>
+            <br> Being physically active can improve your brain,help manage weight,reduce risk of diseases. \n </br>
+            <br> \n </br>
+       <br> Some benefits of staying active are: \n </br>
+                <br> \n </br>
+              1. Makes you feel happier.
+            <br> \n </br>
+            <br> \n </br>
+              2. Help with weight management.
+            <br> \n </br>
+            <br> \n </br>
+              3. Increase Energy Levels.
+            <br> \n </br>
+            <br> \n </br>
+              4. Reduces risk of chronic diseases.
+            <br> \n </br>
+            <br> \n </br>
+              5. Helps with relaxation and sleep quality.
+            <br> \n </br>
+            <br> \n </br>
+              6. Builds stronger Immune System.
+            <br> \n </br>
+            <br> \n </br>
+              7. Reduces Stress.</item>
+    </string-array>
+</resources>
